@@ -43,6 +43,9 @@ Pour cela, nous aurons besoin de 2 borniers type WAGO avec au moins 4 pôles cha
 
 Le SSR se trouve alors en série entre la sortie de la carte électronique et l'alimentation de la résistance. Il peut alors contrôler la puissance envoyer à la résistance en toute sécurité (contrôler par la carte électronique).
 
+<img src="https://github.com/loraraspi91/PV-Router/blob/main/modif_kit.jpg" alt="Smart PV-Router" width="713" height="386">
+
+
 Il conviendra de respecter les normes en vigueur :
 * les rallonges de câble DOIVENT être de section minimale **$2.5mm^2$**
 * il est vivement conseillé d'utiliser des borniers type "WAGO" et non des dominos "à l'ancienne" supportant **20A** minimum.
