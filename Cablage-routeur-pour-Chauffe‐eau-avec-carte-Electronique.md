@@ -1,29 +1,26 @@
-Un chauffe-eau ACI est équipé d'un système de protection spécifique de sa cuve : le système ACI.  
-Ce système est composé de 2 platines électroniques:
-* la **platine de puissance** qui existe en version monophasée ou triphasée.
-* la **platine principale** qui est commune, que l'on soit en monophasé ou en triphasé. Elle est située en dessous de la platine de puissance, est alimentée par cette dernière et contrôle en retour l'alimentation des résistances en fonction de la température choisie. C'est aussi cette platine qui gère la protection de la cuve du chauffe-eau.
+La carte électronique d'un chauffe-eau permet d'alimenter les résistances du chauffe-eau en fonction de la température. Le rôle principale de cette carte est d'assurer une régulation de température (thermostat) et d'assurer la sécurité du chauffe-eau en évitant que l'eau n'entre en ébullition.
 
-Lorsque l'on veut installer un routeur, il sera nécessaire que la platine de puissance soit alimentée par une **phase permanente**, ce qui exclue donc que la platine de puissance soit branchée en aval du ou des sorties du routeur.
+Cette carte électronique est donc un élément de sécurité important pour le chauffe-eau. 
 
-Les sorties du routeur devront être intercalées entre la sortie de la platine de puissance (connecteur blanc d'où sortent 5 fils, dans l'ordre un rouge, une bleu, un rouge, un bleu et un rouge) et les résistances du chauffe-eau.
+Lorsque l'on veut installer un routeur, il sera nécessaire que cette carte électronique soit donc branchée en aval de la sortie du routeur.
+
+En résumé, la sortie du routeur doit donc être intercalée entre la sortie de la carte électronique (connecteur blanc d'où sortent 5 fils) et les résistances du chauffe-eau.
 
 > **ATTENTION** :
-> je déconseille vivement à quiconque de modifier **physiquement** la platine de puissance. Cela peut être dangereux, c'est une **opération irréversible**, et dans tous les cas, il n'y aura plus **aucune garantie**.
+> je déconseille vivement à quiconque de modifier **physiquement** la carte électronique. Cela peut être dangereux, c'est une **opération irréversible**, et dans tous les cas, il n'y aura plus **aucune garantie**.
 
 # Version monophasée
-Il existe 2 versions de carte ACI monophasée. Techniquement parlant, elles sont équivalentes, seuls l'aspect et certains composants sont différents.
+Il existe 2 versions de carte électronique monophasée. Techniquement parlant, elles sont équivalentes, seuls l'aspect et certains composants sont différents.
 
 ## Version KITABLE
-La platine de cette version est en général verte. On la reconnaît notamment au connecteur blanc qui a 5 pôles.
+La carte de cette version est en général verte. On la reconnaît notamment au connecteur blanc qui a 5 pôles.
 
 ![Platine de puissance monophasée KITABLE](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-mono-verte-chauffe-eau-aci.jpg)
 
-Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/sch%C3%A9ma%20ACI%20mono.jpg).
-
-### Routeur Mk2PVRouter et similaires
-Ces routeurs (mono ou tri) disposent de plusieurs circuits électriques indépendants :
+### Smart PV-Router
+Le routeur dispose de plusieurs circuits électriques indépendants :
 * alimentation du routeur
-* alimentation de la ou les charge(s).
+* alimentation de la ou les charge(s) via un SSR (relais électronique).
 
 #### Modification à effectuer pour brancher la sortie du routeur
 > **ALERTE SÉCURITÉ : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension aux bornes de la platine de puissance.  
