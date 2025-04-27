@@ -6,6 +6,8 @@ Lorsque l'on veut installer un routeur, il sera donc nécessaire que cette carte
 
 En résumé, le SSR (relais électronique) du routeur doit donc être intercalée entre la sortie de la carte électronique (connecteur blanc d'où sortent 5 fils) et les résistances du chauffe-eau.
 
+<img src="https://github.com/loraraspi91/PV-Router/blob/main/schema_cablage.jpg" alt="Smart PV-Router" width="533" height="356">
+
 > **ATTENTION** :
 > je déconseille vivement à quiconque de modifier **physiquement** la carte électronique. Cela peut être dangereux, c'est une **opération irréversible**, et dans tous les cas, il n'y aura plus **aucune garantie**.
 
