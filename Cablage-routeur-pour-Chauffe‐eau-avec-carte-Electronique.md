@@ -43,7 +43,7 @@ Pour cela, nous aurons besoin de 2 borniers type WAGO avec au moins 4 pôles cha
 
 Le SSR se trouve alors en série entre la sortie de la carte électronique et l'alimentation de la résistance. Il peut alors contrôler la puissance envoyer à la résistance en toute sécurité (contrôler par la carte électronique).
 
-<img src="https://github.com/loraraspi91/PV-Router/blob/main/modif_kit.jpg" alt="Smart PV-Router" width="713" height="386">
+<img src="https://github.com/loraraspi91/PV-Router/blob/main/modif_kit.jpg" alt="Smart PV-Router">
 
 
 Il conviendra de respecter les normes en vigueur :
@@ -78,29 +78,10 @@ Une fois que le fil a été coupé, on "insérera" le SSR du routeur. Le SSR ser
 Pour cela, nous aurons besoin de 2 borniers type WAGO avec au moins 2 pôles chacun :
 * dans le premier, en sortie de platine de puissance, nous y insérerons le fil coupé provenant du connecteur blanc, ainsi qu'un nouveau fil (n'importe quelle couleur, ni bleu ni vert/jaune) qui sera branché à une borne du SSR.  
 * dans le 2<sup>ème</sup> bornier, nous y insérerons le fil coupé allant à la résistance, ainsi qu'un autre fil (n'importe quelle couleur, ni bleu ni vert/jaune) provenant de la 2<sup>ème</sup> borne du SSR.
+
+<img src="https://github.com/loraraspi91/PV-Router/blob/main/modif_nokit.jpg" alt="Smart PV-Router">
+
 Le SSR se trouve alors en série entre la sortie de la carte électronique et l'alimentation de la résistance.
-
-Il conviendra de respecter les normes en vigueur :
-* les rallonges de câble DOIVENT être de section minimale **$2.5mm^2$**
-* il est vivement conseillé d'utiliser des borniers type "WAGO" et non des dominos "à l'ancienne" supportant **20A** minimum.
-* ne pas étamer les extrémités dénudées. Les borniers WAGO sont prévus pour les fils souples avec ou sans embout serti.
-
-# Version triphasée
-![Platine de puissance triphasée](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-triphase-chauffe-eau-aci.jpg)
-
-Lorsque la carte électronique est installée sur un chauffe-eau, elle se présente comme ceci:
-![Platine de puissance triphasée in situ](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/c3620bbc-4015-474a-bf46-3d4c9a51c02c.jpg)
-
-## Modification à effectuer pour brancher les sorties du routeur
-> **ALERTE SÉCURITÉ : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension aux bornes de la carte électronique.  
-Dans le doute, couper le disjoncteur principal.**
-
-La première chose à faire est de configurer le chauffe-eau en monophasé. Pour ce faire, il s'agit de mettre les 3 résistances en parallèle des unes des autres. Pour ce faire, il s'agit de couper les 3 fils rouges
-
-Détail de la zone connecteur P3:  
-![Détail de la sortie de la carte électronique](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/45df385b-920a-4481-9a2a-8a5a469650a1.jpg)
-
-
 
 Il conviendra de respecter les normes en vigueur :
 * les rallonges de câble DOIVENT être de section minimale **$2.5mm^2$**
