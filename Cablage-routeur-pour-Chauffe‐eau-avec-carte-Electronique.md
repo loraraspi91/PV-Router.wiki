@@ -36,8 +36,9 @@ Pour câbler la sortie du routeur monophasé/triphasé, il conviendra de couper 
 
 Une fois que les 3 fils rouges ont été coupés, on "insérera" la sortie du routeur.  
 Pour cela, nous aurons besoin de 2 borniers type WAGO avec au moins 4 pôles chacun :
-* dans le premier, en sortie de platine de puissance, nous y insérerons les 3 fils rouges provenant du connecteur blanc, ainsi qu'un nouveau fil (n'importe quelle couleur, ni bleu ni vert/jaune) qui sera branché à une borne du TRIAC.  
-* dans le 2<sup>ème</sup> bornier, nous y insérerons les 3 fils rouges allant à la résistance, ainsi qu'un autre fil (n'importe quelle couleur, ni bleu ni vert/jaune) provenant de la 2<sup>ème</sup> borne du TRIAC.
+* dans le premier, en sortie de la carte electronique, nous y insérerons les 3 fils rouges provenant du connecteur blanc, ainsi qu'un nouveau fil (n'importe quelle couleur, ni bleu ni vert/jaune) qui sera branché à une borne du SSR.  
+* dans le 2<sup>ème</sup> bornier, nous y insérerons les 3 fils rouges allant à la résistance, ainsi qu'un autre fil (n'importe quelle couleur, ni bleu ni vert/jaune) provenant de la 2<sup>ème</sup> borne du SSR.
+Le SSR se trouve alors en série entre la sortie de la carte électronique et l'alimentation de la résistance.
 
 Il conviendra de respecter les normes en vigueur :
 * les rallonges de câble DOIVENT être de section minimale **$2.5mm^2$**
@@ -46,31 +47,18 @@ Il conviendra de respecter les normes en vigueur :
 
 Le schéma de câblage est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/HowToInstall.pdf).
 
-### Routeurs type Arsun, eddi, Solic 200, PVMate, ...
-Ces routeurs ne disposent que d'un seul circuit électrique.
-La ou les charges est/sont alimentée(s) directement par le routeur.
-
-#### Modification à effectuer pour brancher la sortie du routeur
-> **ALERTE SÉCURITÉ : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension aux bornes de la platine de puissance.  
-Dans le doute, couper le disjoncteur principal.**
-
-Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/CarteACI_Mono_Autre_Routeur.pdf).
-
-> **RAPPEL** :
-> je déconseille vivement à quiconque de modifier **physiquement** la platine de puissance. Cela peut être dangereux, c'est une **opération irréversible**, et dans tous les cas, il n'y aura plus **aucune garantie**.
-
 ## Version NON KITABLE
-La platine de cette version est en général bleue. Ici, le connecteur blanc n'a que 2 pôles.
+La carte de cette version est en général bleue. Ici, le connecteur blanc n'a que 2 pôles.
 
 [<img alt="Platine de puissance monophasée NON KITABLE" src="https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-mono-non-kitable-aci.jpg" width="50%">](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-mono-non-kitable-aci.jpg)
 
-### Routeur Mk2PVRouter et similaires
-Ces routeurs (mono ou tri) disposent de plusieurs circuits électriques indépendants :
+### Smart PV-Router et similaires
+Le routeur dispose de plusieurs circuits électriques indépendants :
 * alimentation du routeur
-* alimentation de la ou les charge(s).
+* alimentation de la ou les charge(s) via un SSR (relais électronique).
 
 #### Modification à effectuer pour brancher la sortie du routeur
-> **ALERTE SÉCURITÉ : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension aux bornes de la platine de puissance.  
+> **ALERTE SÉCURITÉ : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension aux bornes de la carte électronique.  
 Dans le doute, couper le disjoncteur principal.**
 
 Détail de la zone connecteur P3:  
@@ -81,10 +69,11 @@ Sur la photo ci-dessus, la phase et le neutre sont branchés correctement.
 
 Pour câbler la sortie du routeur monophasé/triphasé, il conviendra de couper le fil bleu (souvent, les 2 fils qui sortent du connecteur P3 sont de la même couleur, en général bleus) à l'endroit entouré en **rouge**.
 
-Une fois que le fil a été coupé, on "insérera" la sortie du routeur.  
+Une fois que le fil a été coupé, on "insérera" la sortie du routeur. Le SSR sera donc intercalé au niveau de la coupure du fil.  
 Pour cela, nous aurons besoin de 2 borniers type WAGO avec au moins 2 pôles chacun :
-* dans le premier, en sortie de platine de puissance, nous y insérerons le fil coupé provenant du connecteur blanc, ainsi qu'un nouveau fil (n'importe quelle couleur, ni bleu ni vert/jaune) qui sera branché à une borne du TRIAC.  
-* dans le 2<sup>ème</sup> bornier, nous y insérerons le fil coupé allant à la résistance, ainsi qu'un autre fil (n'importe quelle couleur, ni bleu ni vert/jaune) provenant de la 2<sup>ème</sup> borne du TRIAC.
+* dans le premier, en sortie de platine de puissance, nous y insérerons le fil coupé provenant du connecteur blanc, ainsi qu'un nouveau fil (n'importe quelle couleur, ni bleu ni vert/jaune) qui sera branché à une borne du SSR.  
+* dans le 2<sup>ème</sup> bornier, nous y insérerons le fil coupé allant à la résistance, ainsi qu'un autre fil (n'importe quelle couleur, ni bleu ni vert/jaune) provenant de la 2<sup>ème</sup> borne du SSR.
+Le SSR se trouve alors en série entre la sortie de la carte électronique et l'alimentation de la résistance.
 
 Il conviendra de respecter les normes en vigueur :
 * les rallonges de câble DOIVENT être de section minimale **$2.5mm^2$**
@@ -93,25 +82,10 @@ Il conviendra de respecter les normes en vigueur :
 
 Le schéma de câblage est [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/HowToInstall.pdf).
 
-### Routeurs type Arsun, eddi, Solic 200, PVMate, ...
-Ces routeurs ne disposent que d'un seul circuit électrique.
-La ou les charges est/sont alimentée(s) directement par le routeur.
-
-#### Modification à effectuer pour brancher la sortie du routeur
-> **ALERTE SÉCURITÉ : Avant toutes manipulations sur l’appareil, il est impératif de couper l'alimentation de votre chauffe‑eau électrique au tableau électrique et de vérifier à l'aide d'un testeur de tension l’absence effective de tension aux bornes de la platine de puissance.  
-Dans le doute, couper le disjoncteur principal.**
-
-Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/docs/CarteACI_Mono_Autre_Routeur.pdf).
-
-> **RAPPEL** :
-> je déconseille vivement à quiconque de modifier **physiquement** la platine de puissance. Cela peut être dangereux, c'est une **opération irréversible**, et dans tous les cas, il n'y aura plus **aucune garantie**.
-
 # Version triphasée
 ![Platine de puissance triphasée](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/carte-puissance-triphase-chauffe-eau-aci.jpg)
 
-Le schéma se trouve [ici](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/sch%C3%A9ma%20ACI%20tri.jpg).
-
-Lorsque la platine de puissance est installée sur un chauffe-eau, elle se présente comme ceci:
+Lorsque la carte électronique est installée sur un chauffe-eau, elle se présente comme ceci:
 ![Platine de puissance triphasée in situ](https://github.com/FredM67/PVRouter-3-phase/blob/main/img/c3620bbc-4015-474a-bf46-3d4c9a51c02c.jpg)
 
 ## Modification à effectuer pour brancher les sorties du routeur
