@@ -1,8 +1,8 @@
 La carte électronique d'un chauffe-eau permet d'alimenter les résistances du chauffe-eau en fonction de la température. Le rôle principale de cette carte est d'assurer une régulation de température (thermostat) et d'assurer la sécurité du chauffe-eau en évitant que l'eau n'entre en ébullition.
 
-Cette carte électronique est donc un élément de sécurité important pour le chauffe-eau. Or, les composants électroniques de cette carte ne peuvent fonctionner qu'à 230V (version monophasé) ou 380V (version triphasé). Il est donc important que cette carte soit alimentée avec la tension préconisée, il n'est donc pas possible de mettre le routeur en amont car celui-ci va perturber le bon fonctionnement la carte électronique du chauffe-eau.
+Cette carte électronique est donc un élément de sécurité important pour le chauffe-eau. Or, les composants électroniques de cette carte ne peuvent fonctionner qu'à 230V (version monophasé) ou 380V (version triphasé). Il est donc important que cette carte soit alimentée avec la tension préconisée, il n'est donc pas possible de mettre le routeur en amont car celui-ci va perturber l'alimentation de la carte et nuire à son bon fonctionnement.
 
-Lorsque l'on veut installer un routeur, il sera donc nécessaire que cette carte électronique soit donc branchée en aval de la sortie (SSR) du routeur.
+En conséquence, lorsque l'on veut installer un routeur, il sera donc nécessaire que cette carte électronique soit branchée en aval de la sortie (SSR) du routeur.
 
 En résumé, le SSR (relais électronique) du routeur doit donc être intercalée entre la sortie de la carte électronique (connecteur blanc d'où sortent 5 fils) et les résistances du chauffe-eau.
 
