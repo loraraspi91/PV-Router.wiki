@@ -11,7 +11,7 @@ En résumé, le SSR (relais électronique) du routeur doit donc être intercalé
 > **ATTENTION** :
 > je déconseille vivement à quiconque de modifier **physiquement** la carte électronique. Cela peut être dangereux, c'est une **opération irréversible**, et dans tous les cas, il n'y aura plus **aucune garantie**.
 
-# Version monophasée
+# Version Kitable ou Non Kitable
 Il existe 2 versions de carte électronique monophasée. Techniquement parlant, elles sont équivalentes, seuls l'aspect et certains composants sont différents.
 
 ## Version KITABLE
