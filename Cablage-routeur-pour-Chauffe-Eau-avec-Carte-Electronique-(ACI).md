@@ -89,5 +89,4 @@ Il conviendra de respecter les normes en vigueur :
 * ne pas étamer les extrémités dénudées. Les borniers WAGO sont prévus pour les fils souples avec ou sans embout serti.
 
 **Page de Référence:**
-
 Cette page est une adaptation de l'excellente page: https://github.com/FredM67/PVRouter-3-phase/wiki/Cartes-ACI-monophas%C3%A9e-et-triphas%C3%A9e
